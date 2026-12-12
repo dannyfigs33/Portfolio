@@ -129,7 +129,8 @@ form{
 }
 label,input, textarea, select{
     display:block;
-    padding-right: 45%;
+	width: 97%
+    padding: auto;
     margin: 3%;
 }
 #project{
