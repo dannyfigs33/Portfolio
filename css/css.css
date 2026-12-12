@@ -48,6 +48,7 @@ nav li a:link{
     text-decoration: none;
 }
 main{
+	display: flex;
     flex: 1;
 }
 main p{
@@ -55,6 +56,9 @@ main p{
 }
 #contact{
     padding-top: 15%;
+}
+.container{
+	flex: 1;
 }
 main h3{
     text-align: center;
