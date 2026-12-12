@@ -59,6 +59,7 @@ main p{
 main h3{
     text-align: center;
     color:#202932;
+	font-family: "Libertinus Serif", Georgia, serif;
 }
 p {
     font-family: "Libertinus Serif", Georgia, serif;
@@ -130,7 +131,7 @@ form{
 label,input, textarea, select{
     display:block;
     width: 70%;
-    margin-top: 1%;
+    margin-top: 3%;
     margin-left: auto;
     margin-right: auto;
     margin-bottom: auto;
